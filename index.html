@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Official Guide - Reading Test 1 - Vocabulary practice</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f7f4;--surface:#fff;--ink:#1c2a31;--muted:#566a73;--line:#d5dcd8;--accent:#1b6b74;--ok:#1d7a3e;--bad:#b3392f;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12191c;--surface:#1a2428;--ink:#e6eceb;--muted:#9bb0b7;--line:#2e3d43;--accent:#6fc3cc;--ok:#6bd28f;--bad:#f08a80;--on:#0d1417;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12191c;--surface:#1a2428;--ink:#e6eceb;--muted:#9bb0b7;--line:#2e3d43;--accent:#6fc3cc;--ok:#6bd28f;--bad:#f08a80;--on:#0d1417;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Literata",Georgia,serif}
+main{max-width:940px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
+h2{font-size:1.4rem;margin:44px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+h3{font-size:1.15rem;margin:0 0 4px}
+.muted{color:var(--muted);font-size:.92rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px 24px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.seg button{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.seg button.act{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;table-layout:fixed;width:100%;min-width:920px;font-size:.92rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:var(--accent);color:var(--on)}
+td:first-child{font-weight:600}
+td i{font-weight:400;color:var(--muted)}
+td.ipa,.acc{color:var(--accent)}
+tr:last-child td{border-bottom:0}
+button{font:inherit;font-size:.95rem;padding:8px 18px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--on);cursor:pointer}
+button.ghost{background:transparent;color:var(--accent)}
+button.sp{padding:3px 7px;line-height:1;vertical-align:middle;background:transparent;color:var(--accent);display:inline-flex;align-items:center;gap:6px;font-size:.85rem}
+button.sp svg{width:16px;height:16px;fill:currentColor}
+button:focus-visible,.flip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.flip{perspective:1200px;height:280px;cursor:pointer;border-radius:10px}
+.inner{position:relative;height:100%;transform-style:preserve-3d;transition:transform .5s}
+.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);border-radius:10px;background:var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px 24px;gap:6px}
+.face.back{transform:rotateY(180deg);font-size:.98rem}
+.big{font-size:2rem;font-weight:600;line-height:1.2}
+.it{color:var(--muted);font-style:italic}
+.fctop{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:10px;color:var(--muted);font-size:.92rem}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-bottom:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.hud{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:600;margin-bottom:14px}
+.q{font-size:1.1rem;margin:0 0 14px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.opts button{background:var(--bg);color:var(--ink);border-color:var(--line);text-align:left;padding:12px 14px}
+.opts button.ok{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok)}
+.opts button.bad{border-color:var(--bad);box-shadow:0 0 0 2px var(--bad)}
+.fb{margin-top:14px;min-height:1.6em}
+@media (prefers-reduced-motion:reduce){.inner,.bar i{transition:none}}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.bank li{border:1px dashed var(--accent);border-radius:999px;padding:2px 14px;font-size:.92rem}
+ol.gaps{padding-left:1.3em;margin:0}
+ol.gaps li{margin:0 0 14px;padding-left:4px}
+input.gap{font:inherit;font-size:.95rem;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:11em;max-width:100%}
+input.gap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+input.gap.ok{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}
+input.gap.bad{border-color:var(--bad);box-shadow:0 0 0 1px var(--bad)}
+.score{margin-top:10px;font-weight:600}
+mark{background:#fff0b0;color:#1c2a31;padding:0 3px;border-radius:3px;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark{background:#4a4217;color:#e6eceb}}
+:root[data-theme="dark"] mark{background:#4a4217;color:#e6eceb}
+.nohl mark{background:none!important;font-weight:inherit;padding:0}
+.tg{display:inline-flex;gap:8px;align-items:center;font-size:.92rem;color:var(--muted);margin-bottom:12px}
+#r1 p,#r2 p{margin:.5em 0;max-width:72ch}
+mark.st{background:#c9ecd0;color:#1c2a31}
+mark.st mark{background:#fff0b0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.st{background:#1f4d33;color:#e6eceb}:root:not([data-theme="light"]) mark.st mark{background:#4a4217}}
+:root[data-theme="dark"] mark.st{background:#1f4d33;color:#e6eceb}
+:root[data-theme="dark"] mark.st mark{background:#4a4217}
+ol.gaps li{max-width:78ch}
+textarea{font:inherit;font-size:.95rem;width:100%;max-width:720px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);resize:vertical}
+textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.trf{margin-top:6px;font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Official Guide - Reading Test 1 - Vocabulary practice</h1>
+<div class="card" style="margin-top:16px;border-left:4px solid var(--accent)">
+<h3>Instructions</h3>
+<p style="margin:4px 0 8px">Study one passage at a time. Start with Passage 1, then use the tabs to move on to the next passage.</p>
+<ol style="margin:0;padding-left:1.3em">
+<li><b>Reading:</b> read the passage in your book first, then study the words from that passage below.</li>
+<li><b>Glossary and structures:</b> read the words, structures, meanings and examples. Click the speaker icons to listen to each word and example sentence.</li>
+<li><b>Flashcards:</b> look at the word, try to remember the meaning, then flip the card. Mark each card “I know it” or “Still learning”.</li>
+<li><b>Gap Fill:</b> complete the sentences with the words from the box. Play new rounds until you get full marks.</li>
+</ol>
+</div>
+<div class="seg" id="seg" role="group" aria-label="Choose passage">
+<button data-f="1" class="act">Passage 1: The Dover Bronze-Age Boat</button>
+<button data-f="2">Passage 2: The changing role of airports</button>
+<button data-f="3">Passage 3: Is Photography Art?</button>
+</div>
+
+<h2>Glossary</h2>
+<div id="g1"><h3 style="margin:8px 0">Passage 1: The Dover Bronze-Age Boat</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:19%"><col style="width:14%"><col style="width:23%"><col style="width:15%"><col style="width:29%"></colgroup>
+<thead><tr><th>Word</th><th>IPA (UK)</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody id="tb1"></tbody></table></div></div>
+<div id="g2"><h3 style="margin:8px 0">Passage 2: The changing role of airports</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:19%"><col style="width:14%"><col style="width:23%"><col style="width:15%"><col style="width:29%"></colgroup>
+<thead><tr><th>Word</th><th>IPA (UK)</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody id="tb2"></tbody></table></div></div>
+<div id="g3"><h3 style="margin:8px 0">Passage 3: Is Photography Art?</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:19%"><col style="width:14%"><col style="width:23%"><col style="width:15%"><col style="width:29%"></colgroup>
+<thead><tr><th>Word</th><th>IPA (UK)</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody id="tb3"></tbody></table></div></div>
+
+<h2>Useful structures</h2>
+<div id="s1"><h3 style="margin:8px 0">Passage 1: The Dover Bronze-Age Boat</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:24%"><col style="width:24%"><col style="width:19%"><col style="width:33%"></colgroup>
+<thead><tr><th>Structure</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><mark class="st">with hindsight</mark></td><td>looking back with knowledge gained later</td><td>nhìn lại thì</td><td>With hindsight, we should have left earlier.</td></tr>
+<tr><td><mark class="st">bring sth to light</mark></td><td>to make something known or discovered</td><td>đưa ra ánh sáng, phát hiện</td><td>The investigation brought several new facts to light.</td></tr>
+<tr><td><mark class="st">get under way</mark></td><td>to begin</td><td>bắt đầu</td><td>The festival will get under way on Friday.</td></tr>
+<tr><td><mark class="st">owing to sth</mark></td><td>because of something</td><td>do, bởi vì</td><td>The match was cancelled owing to bad weather.</td></tr>
+</tbody></table></div></div>
+<div id="s2"><h3 style="margin:8px 0">Passage 2: The changing role of airports</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:24%"><col style="width:24%"><col style="width:19%"><col style="width:33%"></colgroup>
+<thead><tr><th>Structure</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><mark class="st">take on sth</mark></td><td>to accept a role or responsibility</td><td>đảm nhận</td><td>The airport has taken on the role of a business centre.</td></tr>
+<tr><td><mark class="st">in an effort to do sth</mark></td><td>trying to achieve something</td><td>nhằm cố gắng</td><td>They cut prices in an effort to attract customers.</td></tr>
+<tr><td><mark class="st">be dependent on sth</mark></td><td>to rely on something</td><td>phụ thuộc vào</td><td>Our success is dependent on teamwork.</td></tr>
+<tr><td><mark class="st">have an impact on sth</mark></td><td>to affect something</td><td>có tác động đến</td><td>New security rules have had an impact on waiting times.</td></tr>
+</tbody></table></div></div>
+<div id="s3"><h3 style="margin:8px 0">Passage 3: Is Photography Art?</h3><div class="scroll" tabindex="0"><table>
+<colgroup><col style="width:24%"><col style="width:24%"><col style="width:19%"><col style="width:33%"></colgroup>
+<thead><tr><th>Structure</th><th>English meaning</th><th>Nghĩa tiếng Việt</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><mark class="st">take sth for granted</mark></td><td>to expect something without appreciating it</td><td>coi là điều đương nhiên</td><td>We often take clean water for granted.</td></tr>
+<tr><td><mark class="st">regard sth as sth</mark></td><td>to consider something to be a certain thing</td><td>coi là</td><td>Many people regard photography as an art form.</td></tr>
+<tr><td><mark class="st">be a reflection of sth</mark></td><td>to show the nature of something</td><td>là sự phản ánh của</td><td>The design is a reflection of the artist’s personality.</td></tr>
+<tr><td><mark class="st">devote yourself to sth</mark></td><td>to give all your time and energy to something</td><td>cống hiến bản thân cho</td><td>She devoted herself to painting.</td></tr>
+</tbody></table></div></div>
+
+<h2>Flashcards</h2>
+<div class="card">
+<div class="fctop"><span id="fcCount"></span><span id="fcKnown"></span></div>
+<div class="bar"><i id="fcBar"></i></div>
+<div class="flip" id="flip" tabindex="0" role="button" aria-label="Flashcard. Press Enter or Space to flip, arrow keys to change card."><div class="inner"><div class="face" id="ff"></div><div class="face back" id="fb"></div></div></div>
+<div class="btns"><button class="sp" id="fcW"></button><button class="sp" id="fcE"></button></div>
+<div class="btns"><button class="ghost" id="fcPrev">Previous</button><button class="ghost" id="fcFlip">Flip</button><button class="ghost" id="fcNext">Next</button><button class="ghost" id="fcShuf">Shuffle</button></div>
+<div class="btns"><button class="ghost" id="fcAgain">Still learning</button><button id="fcGot">I know it</button></div>
+</div>
+
+<h2>Game: Gap Fill</h2>
+<div class="card" id="game"></div>
+</main>
+<script>
+var IC="<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z\"/></svg>";
+var V=[["preserve", "v", "/prɪˈzɜːv/", "to keep something in good condition so that it lasts", "bảo tồn, giữ gìn", "Salt can preserve fish for months.", 1], ["excavation", "n", "/ˌekskəˈveɪʃn/", "the digging of the ground to find remains from the past", "cuộc khai quật", "The excavation uncovered an ancient tomb.", 1], ["deliberately", "adv", "/dɪˈlɪbərətli/", "on purpose; not by accident", "một cách cố ý", "She deliberately chose a quiet seat.", 1], ["discard", "v", "/dɪˈskɑːd/", "to throw something away because you no longer need it", "vứt bỏ, loại bỏ", "Please discard old newspapers.", 1], ["evidence", "n", "/ˈevɪdəns/", "facts or signs that show something is true", "bằng chứng", "There is no evidence for this claim.", 1], ["context", "n", "/ˈkɒntekst/", "the situation or background that helps explain something", "bối cảnh, ngữ cảnh", "The meaning depends on the context.", 1], ["hypothesis", "n", "/haɪˈpɒθəsɪs/", "an idea suggested as an explanation but not yet proved", "giả thuyết", "The experiment supported our hypothesis.", 1], ["replica", "n", "/ˈreplɪkə/", "an exact copy of something", "bản sao", "It is a replica of an old ship.", 1], ["reconstruction", "n", "/ˌriːkənˈstrʌkʃn/", "the act of building or creating something again", "sự tái dựng, xây dựng lại", "The reconstruction of the bridge took a year.", 1], ["heritage", "n", "/ˈherɪtɪdʒ/", "the history, traditions and buildings passed down from the past", "di sản", "We must protect our cultural heritage.", 1], ["conserve", "v", "/kənˈsɜːv/", "to protect something from damage, loss or waste", "bảo tồn, tiết kiệm", "Turn off the lights to conserve energy.", 1], ["timber", "n", "/ˈtɪmbə/", "wood that is used for building or making things", "gỗ xây dựng", "The house is built from local timber.", 1], ["sediment", "n", "/ˈsedɪmənt/", "solid material that settles at the bottom of water", "trầm tích, cặn lắng", "Sediment collected at the bottom of the lake.", 1], ["abandon", "v", "/əˈbændən/", "to leave a place or thing and not return to it", "bỏ hoang, từ bỏ", "They had to abandon the car in the snow.", 1], ["exhibition", "n", "/ˌeksɪˈbɪʃn/", "a public display of art, objects or information", "cuộc triển lãm", "We saw a photo exhibition in the museum.", 1], ["diversify", "v", "/daɪˈvɜːsɪfaɪ/", "to develop a wider range of products or activities", "đa dạng hóa", "Farmers diversify to reduce risk.", 2], ["revenue", "n", "/ˈrevənjuː/", "money that a business or government receives", "doanh thu, nguồn thu", "The tax brings in a lot of revenue.", 2], ["generate", "v", "/ˈdʒenəreɪt/", "to produce energy, money or ideas", "tạo ra (điện, thu nhập)", "The wind farm will generate power.", 2], ["restriction", "n", "/rɪˈstrɪkʃn/", "a rule or law that limits what people can do", "sự hạn chế, quy định giới hạn", "There is a speed restriction here.", 2], ["downturn", "n", "/ˈdaʊntɜːn/", "a period when business or the economy gets worse", "sự suy thoái", "The downturn affected many families.", 2], ["facility", "n", "/fəˈsɪləti/", "a building, service or piece of equipment for a purpose", "cơ sở vật chất, tiện ích", "The school has a modern sports facility.", 2], ["dedicated", "adj", "/ˈdedɪkeɪtɪd/", "very committed to a job or cause; made for one purpose", "tận tâm; chuyên dụng", "He is a dedicated nurse.", 2], ["competitive advantage", "n phr", "/kəmˈpetətɪv ədˈvɑːntɪdʒ/", "something that puts a company in a better position than its rivals", "lợi thế cạnh tranh", "Low prices are a competitive advantage.", 2], ["stakeholder", "n", "/ˈsteɪkhəʊldə/", "a person or group with an interest in a business or project", "bên liên quan", "Each stakeholder has a different view.", 2], ["proportion", "n", "/prəˈpɔːʃn/", "a part or share of a whole", "tỷ lệ, phần", "A small proportion of pupils walk to school.", 2], ["survey", "n", "/ˈsɜːveɪ/", "a set of questions asked to many people to collect information", "cuộc khảo sát", "A survey showed that most people prefer trains.", 2], ["terminal", "n", "/ˈtɜːmɪnl/", "a building where passengers begin or end a journey", "nhà ga, cảng hành khách", "Our flight leaves from Terminal 2.", 2], ["respondent", "n", "/rɪˈspɒndənt/", "a person who answers a survey or questionnaire", "người trả lời khảo sát", "Most respondents were under thirty.", 2], ["dwell time", "n phr", "/ˈdwel taɪm/", "the amount of time a person spends in one place", "thời gian lưu lại", "A longer dwell time can mean more shopping.", 2], ["aeronautical", "adj", "/ˌeərəˈnɔːtɪkl/", "relating to the science or business of aircraft", "thuộc hàng không", "He studies aeronautical engineering.", 2], ["medium", "n", "/ˈmiːdiəm/", "a way of communicating or expressing ideas", "phương tiện, chất liệu biểu đạt", "Radio is a popular medium for news.", 3], ["mechanical", "adj", "/məˈkænɪkl/", "operated by a machine, or relating to machines", "thuộc cơ khí, máy móc", "It is a mechanical toy, not an electric one.", 3], ["creativity", "n", "/ˌkriːeɪˈtɪvəti/", "the ability to produce new and original ideas", "sự sáng tạo", "Children need space for creativity.", 3], ["reject", "v", "/rɪˈdʒekt/", "to refuse to accept or agree to something", "từ chối, bác bỏ", "They decided to reject the offer.", 3], ["regard", "v", "/rɪˈɡɑːd/", "to think of someone or something in a particular way", "coi, xem là", "I regard him as a good friend.", 3], ["prominent", "adj", "/ˈprɒmɪnənt/", "important and well known", "nổi bật, có tiếng", "He is a prominent local politician.", 3], ["critic", "n", "/ˈkrɪtɪk/", "a person who gives opinions on books, films or art", "nhà phê bình", "The critic praised the new play.", 3], ["elite", "n", "/eɪˈliːt/", "a small group with more power, money or skill than others", "tầng lớp tinh hoa", "Only the elite players were selected.", 3], ["reproduction", "n", "/ˌriːprəˈdʌkʃn/", "a copy of something, such as a painting", "bản sao chép, bản tái tạo", "This is a cheap reproduction of a famous painting.", 3], ["appeal", "n", "/əˈpiːl/", "a quality that makes people like or want something", "sức hấp dẫn", "The new phone has wide appeal.", 3], ["commercial", "adj", "/kəˈmɜːʃl/", "relating to buying and selling, or aiming to make a profit", "thuộc thương mại", "The song was a commercial success.", 3], ["daguerreotype", "n", "/dəˈɡerəʊtaɪp/", "an early type of photograph made on a metal plate", "ảnh daguerreotype (ảnh thời kỳ đầu)", "A daguerreotype was an early type of photograph.", 3], ["portrait", "n", "/ˈpɔːtrət/", "a painting, drawing or photograph of a person", "bức chân dung", "She hung a portrait of her mother on the wall.", 3], ["realism", "n", "/ˈrɪəlɪzəm/", "showing things as they really are", "chủ nghĩa hiện thực, tính chân thực", "The film is praised for its realism.", 3], ["dismiss", "v", "/dɪsˈmɪs/", "to refuse to consider something seriously", "bác bỏ, gạt bỏ", "He tried to dismiss the idea as silly.", 3]];
+var F=1;
+function pool(){return F?V.filter(function(x){return x[6]===F}):V}
+function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function say(t){var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.9;var v=s.getVoices(),b=v.filter(function(x){return x.lang==="en-GB"})[0]||v.filter(function(x){return /^en/.test(x.lang)})[0];if(b)u.voice=b;s.speak(u)}
+document.addEventListener("click",function(e){var b=e.target.closest(".sp[data-s]");if(b)say(b.dataset.s)});
+function row(a){return "<tr><td><button class=\"sp\" data-s=\""+a[0]+"\" aria-label=\"Listen to "+a[0]+"\">"+IC+"</button> "+a[0]+" <i>("+a[1]+")</i></td><td class=\"ipa\">"+a[2]+"</td><td>"+a[3]+"</td><td>"+a[4]+"</td><td>"+a[5]+" <button class=\"sp\" data-s=\""+a[5]+"\" aria-label=\"Listen to the example sentence\">"+IC+"</button></td></tr>"}
+function table(){[1,2,3].forEach(function(n){document.getElementById("tb"+n).innerHTML=V.filter(function(x){return x[6]===n}).map(row).join("");document.getElementById("g"+n).style.display=document.getElementById("s"+n).style.display=(!F||F===n)?"":"none"})}
+/* Flashcards */
+var deck,ci,known,fl=document.getElementById("flip");
+function fc(){var d=deck[ci];fl.classList.remove("on");
+document.getElementById("ff").innerHTML="<div class=\"big\">"+d[0]+"</div><div class=\"acc\">"+d[2]+"</div><div class=\"it\">"+d[1]+"</div><div class=\"muted\" style=\"margin-top:10px\">Click to see the meaning</div>";
+document.getElementById("fb").innerHTML="<div class=\"acc\" style=\"font-weight:600;font-size:1.15rem\">"+d[4]+"</div><div>"+d[3]+"</div><div class=\"it\">“"+d[5]+"”</div>";
+document.getElementById("fcW").dataset.s=d[0];document.getElementById("fcW").innerHTML=IC+" Word";
+document.getElementById("fcE").dataset.s=d[5];document.getElementById("fcE").innerHTML=IC+" Example";
+var n=Object.keys(known).length;
+document.getElementById("fcCount").textContent="Card "+(ci+1)+" of "+deck.length;
+document.getElementById("fcKnown").textContent="Learned: "+n+" / "+deck.length;
+document.getElementById("fcBar").style.width=(n/deck.length*100)+"%"}
+function go(k){ci=(ci+k+deck.length)%deck.length;fc()}
+function tog(){fl.classList.toggle("on")}
+function fcInit(){deck=pool().slice();ci=0;known={};fc()}
+fl.onclick=tog;
+document.getElementById("fcFlip").onclick=tog;
+document.getElementById("fcPrev").onclick=function(){go(-1)};
+document.getElementById("fcNext").onclick=function(){go(1)};
+document.getElementById("fcGot").onclick=function(){known[deck[ci][0]]=1;go(1)};
+document.getElementById("fcAgain").onclick=function(){delete known[deck[ci][0]];go(1)};
+document.getElementById("fcShuf").onclick=function(){sh(deck);ci=0;fc()};
+fl.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tog()}else if(e.key==="ArrowRight")go(1);else if(e.key==="ArrowLeft")go(-1)};
+var LG={"preserve": "My grandmother uses a special method to preserve fruit so that it lasts all winter.", "excavation": "Students joined the excavation near the old castle and found some pieces of pottery.", "deliberately": "I think he deliberately forgot my birthday because he was angry with me.", "discard": "You should discard any food that has been left outside for more than two hours.", "evidence": "The police found no evidence that the man had been at the shop that night.", "context": "It is hard to understand this word without knowing the context in which it was used.", "hypothesis": "Our hypothesis was that students who sleep more would get better results in tests.", "replica": "We bought a small replica of the Eiffel Tower as a souvenir from Paris.", "reconstruction": "After the earthquake, the reconstruction of the town took more than five years.", "heritage": "The old town is a World Heritage site, so many tourists visit it every year.", "conserve": "We should all try to conserve water by taking shorter showers.", "diversify": "Many farmers diversify by growing different crops so they do not depend on only one.", "revenue": "The cinema earns most of its revenue from selling popcorn and drinks.", "generate": "Solar panels on the roof generate enough electricity for the whole house.", "restriction": "There is a restriction on the size of bags you can take onto the plane.", "downturn": "During the economic downturn, many young people found it difficult to get a job.", "facility": "The hotel has a good sports facility with a swimming pool and a gym.", "dedicated": "She is a dedicated teacher who often stays after class to help her students.", "competitive advantage": "Fast delivery gives online shops a competitive advantage over small local stores.", "stakeholder": "Every student is an important stakeholder in the school community.", "proportion": "A large proportion of the people in my class travel to school by bus.", "survey": "We carried out a survey to find out what students eat for lunch.", "medium": "Many young people now use social media as their main medium for sharing news.", "mechanical": "My bike has a mechanical problem, so I need to take it to the repair shop.", "creativity": "Art classes help children develop their creativity and imagination.", "reject": "The company decided to reject my application because I had no experience.", "regard": "Many people regard football as the most exciting sport in the world.", "prominent": "She is a prominent doctor and is often invited to speak on television.", "critic": "The film critic wrote that the movie was too long and rather boring.", "elite": "Only an elite group of athletes can take part in the Olympic Games.", "reproduction": "This painting is only a reproduction; the original is in a museum in Paris.", "appeal": "The festival has a wide appeal for both young people and older visitors.", "commercial": "The film was a great commercial success and made millions of dollars.", "timber": "The old bridge was repaired with strong timber from a forest near the village.", "sediment": "After the flood, a thick layer of sediment covered the fields and the road.", "abandon": "The family had to abandon their house when the river rose too high.", "exhibition": "My class visited an exhibition about space travel at the science museum last week.", "terminal": "Passengers can buy food and gifts in the terminal while they wait for their flights.", "respondent": "Most respondents in the survey said that they use public transport at least twice a week.", "dwell time": "Passengers who arrive early have a longer dwell time, so they often spend more money in the airport shops.", "aeronautical": "She is studying aeronautical engineering because she wants to design passenger planes in the future.", "daguerreotype": "In a museum I saw a daguerreotype of a family taken more than a hundred and fifty years ago.", "portrait": "My uncle painted a portrait of our grandmother, and it now hangs in the living room.", "realism": "Many people enjoy the film because of its realism, which makes the story feel like real life.", "dismiss": "The manager decided to dismiss the idea because it would be too expensive for the small team."};
+/* Game: gap fill */
+var G=document.getElementById("game"),rd=[];
+function norm(t){return t.toLowerCase().trim().replace(/-/g," ").replace(/\s+/g," ").replace("utilize","utilise").replace("skeptical","sceptical")}
+function start(){
+rd=sh(pool().slice()).slice(0,8);
+var bank=sh(rd.slice());
+G.innerHTML="<p class=\"q\">Fill each gap with a word or phrase from the box. Each one is used once.</p><ul class=\"bank\">"+bank.map(function(a){return "<li>"+a[0]+"</li>"}).join("")+"</ul><ol class=\"gaps\">"+rd.map(function(a,i){return "<li>"+LG[a[0]].replace(new RegExp(a[0],"i"),"<input type=\"text\" class=\"gap\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" aria-label=\"Gap "+(i+1)+"\">")+"</li>"}).join("")+"</ol><div class=\"btns\"><button id=\"chk\">Check answers</button><button class=\"ghost\" id=\"hint\">Hint: first letter</button><button class=\"ghost\" id=\"shw\">Show answers</button><button class=\"ghost\" id=\"nw\">New round</button></div><div class=\"score\" id=\"sc\" aria-live=\"polite\"></div>"}
+G.addEventListener("click",function(e){
+var b=e.target.closest("button");if(!b)return;
+var ins=G.querySelectorAll("input.gap"),sc=document.getElementById("sc");
+if(b.id==="nw"){start()}
+else if(b.id==="hint"){ins.forEach(function(el,i){if(!el.value)el.placeholder=rd[i][0].charAt(0)+"…"})}
+else if(b.id==="shw"){ins.forEach(function(el,i){el.value=rd[i][0];el.classList.remove("bad");el.classList.add("ok")});sc.textContent="Answers shown."}
+else if(b.id==="chk"){var n=0;ins.forEach(function(el,i){var ok=norm(el.value)===norm(rd[i][0]);el.classList.toggle("ok",ok);el.classList.toggle("bad",!ok);if(ok)n++});sc.textContent="Score: "+n+" / "+rd.length+(n===rd.length?" Excellent!":"")}});
+/* Passage filter */
+function refresh(){table();fcInit();start()}
+document.getElementById("seg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;F=+b.dataset.f;this.querySelectorAll("button").forEach(function(x){x.classList.toggle("act",x===b)});refresh()});
+refresh();
+</script>
+</body>
+</html>
